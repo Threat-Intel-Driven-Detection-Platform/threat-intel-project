@@ -1,0 +1,163 @@
+{
+  "scope": {
+    "database": "data/threat_intel.db",
+    "dns_log": "data/network/dns_queries.json",
+    "connection_log": "data/network/connections.json",
+    "matcher": "network/ioc_matcher.py",
+    "method": "Coverage is calculated by invoking the same run_matching() function used by the project matcher.",
+    "counts_note": "IOC/observable coverage counts are unique indicator records; event counts are reported separately."
+  },
+  "inventory": {
+    "original_ioc_records": 119989,
+    "original_ioc_type_counts": {
+      "bitcoin_address": 1,
+      "cve": 1627,
+      "domain": 29715,
+      "email": 49,
+      "hostname": 8176,
+      "ip": 378,
+      "ip:port": 5138,
+      "md5_hash": 9428,
+      "sha1_hash": 8883,
+      "sha256_hash": 18023,
+      "ssl_cert_fingerprint": 4,
+      "url": 38479,
+      "yara": 88
+    },
+    "derived_observable_records": 51192,
+    "derived_observable_type_counts": {
+      "domain": 22279,
+      "ip": 16200,
+      "port": 12713
+    },
+    "matcher_input_records_including_derived": 171181
+  },
+  "zeek_data": {
+    "dns_records": 168848,
+    "connection_records": 182383
+  },
+  "original_ioc_coverage": {
+    "definition": "Original domain, hostname, IP, and IP:Port records checked directly by the current DNS/connection matcher. URL full-path checks are excluded.",
+    "eligible": 43407,
+    "checked": 43407,
+    "matched": 0,
+    "unmatched": 43407,
+    "coverage_percent": 0.0,
+    "matched_unique_by_type": {
+      "domain": 0,
+      "hostname": 0,
+      "ip": 0,
+      "ip:port": 0
+    },
+    "matched_unique_original_ioc_ids": 0
+  },
+  "derived_observable_coverage": {
+    "definition": "Derived observables are counted separately from original IOC records. A derived match is evidence for the linked original URL, not a full URL/path match.",
+    "inventory_by_type": {
+      "domain": 22279,
+      "ip": 16200,
+      "port": 12713
+    },
+    "matched_unique_observables_by_type": {
+      "domain": 16318,
+      "ip": 1,
+      "port": 0
+    },
+    "matched_parent_original_url_ioc_ids": 16319,
+    "port_handling": "Derived port observables are mapped to ioc_type='port' and excluded from matching indexes because a port alone is not reliable evidence."
+  },
+  "url_context": {
+    "original_url_ioc_count": 38479,
+    "http_validation": {
+      "matcher": "network/http_matcher.py",
+      "dataset_label": "synthetic_validation",
+      "http_records_checked": 1,
+      "url_ioc_records_loaded": 38479,
+      "unique_url_iocs_matched": 5,
+      "unique_url_iocs_unmatched_in_this_fixture": 38474,
+      "detection_events": 6,
+      "match_events_by_type": {
+        "EXACT_FULL_URL": 1,
+        "EXACT_URL_HOST": 5
+      },
+      "scope_note": "These figures apply only to the single synthetic http.log fixture. They are not official PCAP coverage and must not be combined with DNS/connection detection counts."
+    },
+    "primary_matcher_integration": "HTTP matching is implemented and separately validated, but its results are not yet integrated into the primary detections.json pipeline.",
+    "interpretation": "EXACT_URL_HOST is host-level evidence, not a full URL match. EXACT_FULL_URL requires both host and URI/path to match."
+  },
+  "unsupported_original_iocs": {
+    "bitcoin_address": {
+      "count": 1,
+      "reason": "Not directly matchable from the current DNS/connection matcher."
+    },
+    "cve": {
+      "count": 1627,
+      "reason": "Not directly matchable from the current DNS/connection matcher."
+    },
+    "email": {
+      "count": 49,
+      "reason": "Not directly matchable from the current DNS/connection matcher."
+    },
+    "md5_hash": {
+      "count": 9428,
+      "reason": "Requires file hash evidence from files.log or safely extracted files."
+    },
+    "sha1_hash": {
+      "count": 8883,
+      "reason": "Requires file hash evidence from files.log or safely extracted files."
+    },
+    "sha256_hash": {
+      "count": 18023,
+      "reason": "Requires file hash evidence from files.log or safely extracted files."
+    },
+    "ssl_cert_fingerprint": {
+      "count": 4,
+      "reason": "Requires TLS/certificate evidence."
+    },
+    "yara": {
+      "count": 88,
+      "reason": "Requires file/content scanning evidence."
+    }
+  },
+  "event_counts": {
+    "total_match_events": 167563,
+    "by_match_type": {
+      "EXACT_DOMAIN": 91722,
+      "SUBDOMAIN_OF_IOC_DOMAIN": 75830,
+      "EXACT_IP": 11
+    },
+    "http_synthetic_validation_events": 6,
+    "http_synthetic_match_types": {
+      "EXACT_FULL_URL": 1,
+      "EXACT_URL_HOST": 5
+    }
+  },
+  "limitations": [
+    "Original IOC coverage denominator is 43,407 eligible domain, hostname, IP and IP:Port records checked directly against DNS/connection data.",
+    "URL host/full-URL matching is implemented in a separate HTTP validation script and has only been tested against one synthetic HTTP record; it is not yet integrated into the primary detections.json pipeline.",
+    "The six HTTP match events represent five unique URL IOCs and are synthetic validation evidence, not official findings.",
+    "EXACT_URL_HOST is host-level evidence only; only EXACT_FULL_URL confirms both host and URI/path.",
+    "File-hash matching is not implemented because the available synthetic PCAP produced no files.log or file-hash evidence.",
+    "MD5, SHA1 and SHA256 IOCs require file hash evidence; YARA requires file/content scanning; SSL certificate fingerprints require TLS/certificate evidence.",
+    "CVE, email and Bitcoin indicators are not directly matchable from the current DNS/connection/HTTP evidence.",
+    "Derived port observables are mapped to type 'port' and intentionally excluded from matching indexes; they are not domain matches.",
+    "The original DNS/connection dataset provenance must be confirmed before labelling its detections as official.",
+    "Unique IOC/observable counts are distinct from detection event counts."
+  ],
+  "partially_supported_original_iocs": {
+    "url": {
+      "count": 38479,
+      "status": "implemented_in_separate_synthetic_http_validation",
+      "matched_unique_in_fixture": 5,
+      "reason": "Host and full URL matching are implemented in http_matcher.py. Only one synthetic HTTP record was checked; integration into the primary detection pipeline and representative PCAP coverage remain pending."
+    }
+  },
+  "unsupported_original_ioc_total": 38103,
+  "unsupported_derived_observables": {
+    "port": {
+      "count": 12713,
+      "reason": "Port-only derived observables are intentionally not matched because a port number alone is not sufficient threat evidence."
+    }
+  },
+  "report_status": "Corrected interpretation of current matcher and separate synthetic HTTP validation; not a claim that all Week 4 integration/testing tasks are complete."
+}

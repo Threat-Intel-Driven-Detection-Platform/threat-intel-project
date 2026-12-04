@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "dataset": "f9ee458fa17b",
+  "evidence_source": "C:\\Users\\bakrn\\Downloads\\New folder (2)\\threat-intel-project\\results\\gak_pcap_uploads\\f9ee458fa17b\\mitre_input.jsonl",
+  "total_input_alerts": 2303,
+  "confirmed_techniques": 0,
+  "candidate_techniques": [
+    "T1105"
+  ],
+  "candidate_technique_count": 1,
+  "candidate_groups_total": 2,
+  "unique_alerts_associated": 2,
+  "candidate_group_counts_by_technique": {
+    "T1105": 2
+  },
+  "unique_alerts_by_technique": {
+    "T1105": 2
+  },
+  "mapping_policy": "Behavior candidates only. No confirmed techniques. IOC matches do not demonstrate adversary objectives.",
+  "limitations": [
+    "Only Wazuh/Zeek events present in input can be assessed. Missing HTTP/DNS/files evidence cannot support those techniques.",
+    "Window and event-count thresholds are analyst-configurable heuristics, not MITRE official criteria.",
+    "Wazuh ingestion timestamps are used only when event timestamps are unavailable; this may distort timing.",
+    "One event may support multiple different candidate hypotheses; per-technique counts must not be added as unique alert totals.",
+    "T1595 versus T1046 uses operator-provided internal CIDRs and is not an attribution of attacker intent."
+  ],
+  "config": {
+    "window_seconds": 600,
+    "min_ports": 20,
+    "min_events": 20,
+    "min_targets": 10,
+    "min_beacons": 6,
+    "max_interval_cv": 0.3,
+    "internal_cidrs": []
+  },
+  "excluded": {},
+  "groups": [
+    {
+      "group_id": "6313eb531c86eeb8",
+      "technique_id": "T1105",
+      "technique_name": "Ingress Tool Transfer",
+      "tactic": "Command and Control",
+      "mapping_status": "candidate_only",
+      "confirmed_techniques": [],
+      "evidence_pattern": "http_file_transfer_candidate",
+      "evidence": {
+        "uri": "/api/file/get-file/29842.ps1",
+        "host": "5.252.153.241",
+        "file_id": "FlOAUA3quB8z4xfZ0d",
+        "hash_observed": false,
+        "response_bytes": 1512.0
+      },
+      "mapping_reason": "An HTTP 200 response with bytes and file identity references a tool-like filename. Delivery or execution is not confirmed.",
+      "event_count": 1,
+      "unique_match_ids": 1,
+      "match_ids": [
+        "f9ee458fa17b:http.log:2"
+      ],
+      "window_start_unix": 1737574800,
+      "window_end_unix": 1737575400
+    },
+    {
+      "group_id": "690bf98b36780024",
+      "technique_id": "T1105",
+      "technique_name": "Ingress Tool Transfer",
+      "tactic": "Command and Control",
+      "mapping_status": "candidate_only",
+      "confirmed_techniques": [],
+      "evidence_pattern": "http_file_transfer_candidate",
+      "evidence": {
+        "uri": "/api/file/get-file/pas.ps1",
+        "host": "5.252.153.241",
+        "file_id": "FCaEmMqW6MEJIsXoi",
+        "hash_observed": false,
+        "response_bytes": 1553.0
+      },
+      "mapping_reason": "An HTTP 200 response with bytes and file identity references a tool-like filename. Delivery or execution is not confirmed.",
+      "event_count": 1,
+      "unique_match_ids": 1,
+      "match_ids": [
+        "f9ee458fa17b:http.log:23"
+      ],
+      "window_start_unix": 1737574800,
+      "window_end_unix": 1737575400
+    }
+  ],
+  "invalid_or_nonobject_lines": 0
+}

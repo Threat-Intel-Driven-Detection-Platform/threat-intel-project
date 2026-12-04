@@ -1,0 +1,10 @@
+<group name="threat_intel,week4,">
+  <rule id="100508" level="5">
+    <if_sid>100500</if_sid>
+    <field name="match_type">^EXACT_IP_ENDPOINT$</field>
+    <field name="evidence_source">^conn.log$</field>
+    <field name="dataset_label">^SYNTHETIC_WEEK4_VALIDATION$</field>
+    <description>Week 4: Synthetic exact IP endpoint IOC match - $(indicator)</description>
+    <group>threat_intel,week4,synthetic_validation,exact_ip,</group>
+  </rule>
+</group>

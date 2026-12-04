@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "denominator": "unique original IOC records; derived observables are excluded",
+  "log_availability": {
+    "conn.log": true,
+    "dns.log": true,
+    "http.log": false,
+    "files.log": false
+  },
+  "by_original_ioc_type": {
+    "domain": {
+      "total": 8,
+      "eligible": 8,
+      "checked": 8,
+      "matched": 2,
+      "unmatched": 6,
+      "unsupported": 0
+    },
+    "hostname": {
+      "total": 6,
+      "eligible": 6,
+      "checked": 6,
+      "matched": 0,
+      "unmatched": 6,
+      "unsupported": 0
+    },
+    "ip": {
+      "total": 5,
+      "eligible": 5,
+      "checked": 5,
+      "matched": 5,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "ip_port": {
+      "total": 6,
+      "eligible": 6,
+      "checked": 6,
+      "matched": 5,
+      "unmatched": 1,
+      "unsupported": 0
+    },
+    "url": {
+      "total": 5,
+      "eligible": 0,
+      "checked": 0,
+      "matched": 0,
+      "unmatched": 0,
+      "unsupported": 5
+    }
+  },
+  "totals": {
+    "total": 30,
+    "eligible": 25,
+    "checked": 25,
+    "matched": 12,
+    "unmatched": 13,
+    "unsupported": 5
+  },
+  "unique_detection_events": 14,
+  "limitations": [
+    "A match is an observed indicator in the specified Zeek field, not proof of compromise.",
+    "URL host matches are host-level evidence; only EXACT_FULL_URL matched both HTTP host and URI.",
+    "Hash IOC coverage is eligible only when files.log is supplied; absent hash evidence is unsupported, not unmatched.",
+    "When an IOC type lacks its required Zeek log, those records are unsupported and excluded from the checked denominator.",
+    "Derived observables retain their original IOC reference and are not counted as additional original IOCs."
+  ],
+  "derived_observable_context_groups": 0,
+  "derived_observable_context_associations": 0,
+  "derived_observable_context_by_log": {},
+  "dataset_label": "SYNTHETIC_VALIDATION",
+  "fixture_ioc_records": 30,
+  "fixture_dns_records": 40,
+  "fixture_connection_records": 61,
+  "notice": "Controlled synthetic fixture only. These detections must not be presented as findings from the official PCAP or production IOC feeds."
+}

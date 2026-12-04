@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	http
+#open	2026-11-26-00-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	method	host	uri	status_code
+#types	time	string	addr	port	addr	port	string	string	string	count
+1795651205.0	SYN-URL	192.0.2.10	50002	198.51.100.200	443	GET	abc.fetish-friends.com:443	/uploads/appclient.zip	200
+1795651222.0	SYN-HTTP-NEG	192.0.2.10	55001	198.51.100.200	80	GET	unrelated.invalid	/no-match	404
+#close	2026-11-26-00-00-30

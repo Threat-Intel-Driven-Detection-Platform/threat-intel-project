@@ -1,0 +1,128 @@
+{
+  "scope": {
+    "database": "data/threat_intel.db",
+    "dns_log": "data/network/dns_queries.json",
+    "connection_log": "data/network/connections.json",
+    "matcher": "network/ioc_matcher.py",
+    "method": "Coverage is calculated by invoking the same run_matching() function used by the project matcher.",
+    "counts_note": "IOC/observable coverage counts are unique indicator records; event counts are reported separately."
+  },
+  "inventory": {
+    "original_ioc_records": 119989,
+    "original_ioc_type_counts": {
+      "bitcoin_address": 1,
+      "cve": 1627,
+      "domain": 29715,
+      "email": 49,
+      "hostname": 8176,
+      "ip": 378,
+      "ip:port": 5138,
+      "md5_hash": 9428,
+      "sha1_hash": 8883,
+      "sha256_hash": 18023,
+      "ssl_cert_fingerprint": 4,
+      "url": 38479,
+      "yara": 88
+    },
+    "derived_observable_records": 51192,
+    "derived_observable_type_counts": {
+      "domain": 22279,
+      "ip": 16200,
+      "port": 12713
+    },
+    "matcher_input_records_including_derived": 171181
+  },
+  "zeek_data": {
+    "dns_records": 168848,
+    "connection_records": 182383
+  },
+  "original_ioc_coverage": {
+    "definition": "Original domain, hostname, IP, and IP:Port records checked directly by the current DNS/connection matcher. URL full-path checks are excluded.",
+    "eligible": 43407,
+    "checked": 43407,
+    "matched": 0,
+    "unmatched": 43407,
+    "coverage_percent": 0.0,
+    "matched_unique_by_type": {
+      "domain": 0,
+      "hostname": 0,
+      "ip": 0,
+      "ip:port": 0
+    },
+    "matched_unique_original_ioc_ids": 0
+  },
+  "derived_observable_coverage": {
+    "definition": "Derived observables are counted separately from original IOC records. A derived match is evidence for the linked original URL, not a full URL/path match.",
+    "inventory_by_type": {
+      "domain": 22279,
+      "ip": 16200,
+      "port": 12713
+    },
+    "matched_unique_observables_by_type": {
+      "domain": 16318,
+      "ip": 1,
+      "port": 0
+    },
+    "matched_parent_original_url_ioc_ids": 16319,
+    "warning": "The matcher currently maps derived observable_type='port' to ioc_type='domain' in load_iocs(). Port-derived records are therefore not safely classifiable as domain evidence until that matcher mapping is corrected."
+  },
+  "url_context": {
+    "original_url_ioc_count": 38479,
+    "url_ip_port_endpoint_match_events": 0,
+    "warning": "An endpoint match or a derived host/IP match does not confirm that the complete URL or URI path was requested."
+  },
+  "unsupported_original_iocs": {
+    "bitcoin_address": {
+      "count": 1,
+      "reason": "Not directly matchable from the current DNS/connection matcher."
+    },
+    "cve": {
+      "count": 1627,
+      "reason": "Not directly matchable from the current DNS/connection matcher."
+    },
+    "email": {
+      "count": 49,
+      "reason": "Not directly matchable from the current DNS/connection matcher."
+    },
+    "md5_hash": {
+      "count": 9428,
+      "reason": "Requires file hash evidence from files.log or safely extracted files."
+    },
+    "sha1_hash": {
+      "count": 8883,
+      "reason": "Requires file hash evidence from files.log or safely extracted files."
+    },
+    "sha256_hash": {
+      "count": 18023,
+      "reason": "Requires file hash evidence from files.log or safely extracted files."
+    },
+    "ssl_cert_fingerprint": {
+      "count": 4,
+      "reason": "Requires TLS/certificate evidence."
+    },
+    "url": {
+      "count": 38479,
+      "reason": "Full URL/URI path matching is not implemented; host or endpoint evidence is contextual only."
+    },
+    "yara": {
+      "count": 88,
+      "reason": "Requires file/content scanning evidence."
+    }
+  },
+  "event_counts": {
+    "total_match_events": 167563,
+    "by_match_type": {
+      "EXACT_DOMAIN": 91722,
+      "SUBDOMAIN_OF_IOC_DOMAIN": 75830,
+      "EXACT_IP": 11
+    }
+  },
+  "limitations": [
+    "The report reuses the project's actual matcher and therefore reflects its current matching behavior, including its current limitations.",
+    "The original IOC coverage denominator excludes URL full-path matching because the current matcher does not parse http.log.",
+    "Derived observables are not counted as additional original IOCs.",
+    "Hash matching requires file hash evidence; the current matcher does not inspect files.log.",
+    "Derived port observables are currently assigned ioc_type='domain' by load_iocs(); do not treat them as valid domain matches.",
+    "Unique IOC/observable counts are distinct from detection event counts."
+  ]
+}

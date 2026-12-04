@@ -1,0 +1,28 @@
+{
+  "original_iocs": 119989,
+  "reference_matcher": {
+    "total_matches": 109,
+    "direct_events": 1,
+    "context_events": 108,
+    "unique_direct_values": 1
+  },
+  "existing_matcher": {
+    "total_matches": 125,
+    "direct_events": 1,
+    "context_events": 124,
+    "unique_direct_ioc_records": 1,
+    "direct_match_types": {
+      "EXACT_IP": 1
+    }
+  },
+  "unified_matcher": {
+    "direct_events": 1,
+    "unique_matched_iocs": 1,
+    "context_associations": 124,
+    "coverage_percent": 68.2396,
+    "match_rate_percent": 0.0012,
+    "matches_by_type": {
+      "EXACT_IP": 1
+    }
+  }
+}

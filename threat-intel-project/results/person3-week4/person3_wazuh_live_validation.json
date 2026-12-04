@@ -1,0 +1,76 @@
+{
+  "project": "Threat-Intel-Driven Detection Platform",
+  "phase": "Week 4",
+  "owner": "Person 3",
+  "dataset": "SYNTHETIC_WEEK4_VALIDATION",
+  "expected_events": 5,
+  "archives_found": 5,
+  "alerts_found": 5,
+  "rule_distribution": {
+    "100508": 4,
+    "100505": 1
+  },
+  "validation_passed": true,
+  "records": [
+    {
+      "match_id": "M-c01ecf1ee40fe679",
+      "indicator": "103.9.77.116",
+      "risk_score": 18,
+      "risk_level": "Low",
+      "mitre_status": "not_confirmed",
+      "archive_count": 1,
+      "alert_count": 1,
+      "rule_ids": [
+        "100508"
+      ]
+    },
+    {
+      "match_id": "M-a502c0d4c725696a",
+      "indicator": "102.216.154.102",
+      "risk_score": 18,
+      "risk_level": "Low",
+      "mitre_status": "not_confirmed",
+      "archive_count": 1,
+      "alert_count": 1,
+      "rule_ids": [
+        "100508"
+      ]
+    },
+    {
+      "match_id": "M-f19a6384a7cf050d",
+      "indicator": "101.53.80.20",
+      "risk_score": 18,
+      "risk_level": "Low",
+      "mitre_status": "not_confirmed",
+      "archive_count": 1,
+      "alert_count": 1,
+      "rule_ids": [
+        "100508"
+      ]
+    },
+    {
+      "match_id": "M-0bd334141c479040",
+      "indicator": "103.27.80.145",
+      "risk_score": 18,
+      "risk_level": "Low",
+      "mitre_status": "not_confirmed",
+      "archive_count": 1,
+      "alert_count": 1,
+      "rule_ids": [
+        "100508"
+      ]
+    },
+    {
+      "match_id": "M-6964ceb0783ceb2e",
+      "indicator": "0.ygg.l1qu1d.net",
+      "risk_score": 26,
+      "risk_level": "Medium",
+      "mitre_status": "not_confirmed",
+      "archive_count": 1,
+      "alert_count": 1,
+      "rule_ids": [
+        "100505"
+      ]
+    }
+  ]
+}

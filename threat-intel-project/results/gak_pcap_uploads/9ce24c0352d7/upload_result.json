@@ -1,0 +1,22 @@
+{
+  "upload_id": "9ce24c0352d7",
+  "filename": "2025-01-22-traffic-analysis-exercise.pcap",
+  "uploaded_at": "2026-12-03T14:21:39.172523+00:00",
+  "file_size_bytes": 26759675,
+  "zeek_version_command": "wsl.exe -> /opt/zeek/bin/zeek -r <capture> -C LogAscii::use_json=T",
+  "zeek_runtime": "wsl",
+  "log_records": {
+    "conn": 859,
+    "dns": 817,
+    "http": 627
+  },
+  "ioc_database_ip_count": 23426,
+  "detection_events": 0,
+  "unique_matched_iocs": 0,
+  "unique_matched_connections": 0,
+  "scoring_status": "not_scored",
+  "scoring_note": "IOC matches are shown as detections. The existing project risk-scoring engine has not been invoked by this upload adapter.",
+  "detections": [],
+  "zeek_logs_directory": "C:\\Users\\bakrn\\Downloads\\New folder (2)\\threat-intel-project\\results\\gak_pcap_uploads\\9ce24c0352d7\\zeek",
+  "capture_path": "C:\\Users\\bakrn\\Downloads\\New folder (2)\\threat-intel-project\\results\\gak_pcap_uploads\\9ce24c0352d7\\input\\capture.pcap"
+}

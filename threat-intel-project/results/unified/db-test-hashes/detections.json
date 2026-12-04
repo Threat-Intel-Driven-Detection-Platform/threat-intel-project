@@ -1,0 +1,41 @@
+[
+  {
+    "match_id": "c009cbecaa20551366fb27b1",
+    "dataset": "REAL_PCAP_2026_11_25_HASHES",
+    "ti_event": "ioc_match",
+    "ioc_id": "a2aa3cb20f5b11b26287fb1ad407ae61fecb12c34f583dcc82aa9ed3d293d62f",
+    "ioc_key": [
+      "OTX",
+      "a2aa3cb20f5b11b26287fb1ad407ae61fecb12c34f583dcc82aa9ed3d293d62f"
+    ],
+    "ioc": "37.77.150.119",
+    "ioc_type": "ip",
+    "ioc_source": "OTX",
+    "source": "OTX",
+    "original_ioc_ref": null,
+    "confidence": null,
+    "threat_type": "threat_intelligence",
+    "malware": null,
+    "match_type": "EXACT_IP",
+    "matched_value": "37.77.150.119",
+    "matched_field": "id.orig_h",
+    "is_derived_context": false,
+    "evidence_source": "conn.log",
+    "evidence_line": 39226,
+    "timestamp": 1795142387.86834,
+    "uid": "CW1hAo4cgXuUsogGM9",
+    "fuid": null,
+    "src_ip": "37.77.150.119",
+    "src_port": 42384,
+    "dst_ip": "203.161.44.208",
+    "dst_port": 443,
+    "score": 55,
+    "severity": "medium",
+    "score_reason": {
+      "source_weight": 25,
+      "match_weight": 30,
+      "confidence_bonus": 0,
+      "context_cap_applied": false
+    }
+  }
+]

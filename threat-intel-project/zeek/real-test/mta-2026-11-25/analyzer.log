@@ -1,0 +1,129 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	analyzer
+#open	2026-11-27-01-44-25
+#fields	ts	analyzer_kind	analyzer_name	uid	fuid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	failure_reason	failure_data
+#types	time	string	string	string	string	addr	port	addr	port	enum	string	string
+1795046506.244813	protocol	HTTP	CSB56P3mqG5Afcx2f6	-	185.89.159.14	49203	203.161.44.208	80	tcp	not a http request line	-
+1795046586.978676	protocol	HTTP	CoRyB7h94SBhIusH8	-	139.135.60.92	60104	203.161.44.208	80	tcp	not a http request line	-
+1795047820.571092	protocol	SSL	COkmVa48T9fkqwiYQ7	-	159.65.80.209	58614	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795048401.300728	protocol	SSL	C7h3n01QOpnnwJGec6	-	18.218.118.203	49738	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795048565.423755	protocol	SSL	CIiQ8paM5aD8E6HLd	-	18.218.118.203	60958	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795049089.855273	protocol	SSL	CoqslT20vfpN8Vk1o4	-	91.196.152.231	33559	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795050428.976830	packet	GTPV1	C0yf8k4WCymqoRj60a	-	64.62.197.191	39869	203.161.44.208	2123	udp	GTPv1 bad Version	-
+1795050804.295459	protocol	SSL	CBWdx430qKFfwhoYX2	-	45.79.181.104	43462	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795050804.605226	protocol	SSL	CXDNpH3IKGEnFjw623	-	45.79.181.104	43476	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795051073.894851	protocol	SSL	CK7G7Y14CIyX7QB9Z1	-	167.94.146.48	51784	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795051078.582827	protocol	HTTP	CurSUCbGTnolSbe4a	-	167.94.146.48	59874	203.161.44.208	27017	tcp	not a http request line	-
+1795051090.185757	protocol	SSL	C8U2Pa2lS1Kn6K6pPc	-	167.94.146.48	59914	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795053041.485966	protocol	LDAP_UDP	C65cuGcr1MOaIzTb2	-	64.62.197.19	60853	203.161.44.208	389	udp	expecting 1 bytes for unpacking value (0 bytes available) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/asn1.spicy:102:11-105:5)	0\x84\x00\x00\x00-\x02\x01\x01c\x84\x00\x00\x00$\x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobject
+1795055057.971304	protocol	SSL	CnK5vd1UIwLqIZpgpd	-	66.132.172.105	59570	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795055065.722613	protocol	HTTP	CFsB0RWd3XZalnQ6h	-	66.132.172.105	15920	203.161.44.208	80	tcp	not a http request line	-
+1795055080.463179	protocol	SSL	CzO7DrMuPY823icIb	-	66.132.172.105	42428	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795059472.572874	protocol	SSL	CkHOaZ1cDwIItken6k	-	106.63.26.13	64195	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795059688.902911	protocol	SSL	CyngXx4ezckE4DSQL2	-	106.63.26.156	55019	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795060722.503841	protocol	SSL	CUklnK2DFB3ZW6uu89	-	199.165.159.73	7250	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795065711.221030	protocol	SSL	CopR6p2jwVGlaRpZx	-	66.132.159.25	31126	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795065720.431751	protocol	SSL	CidEkK3dsRxt4Opbai	-	66.132.159.25	11030	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795065722.076268	protocol	HTTP	C0DCDZ10LZkxTuFB0e	-	66.132.159.25	11072	203.161.44.208	27017	tcp	not a http request line	-
+1795065728.996454	protocol	SSL	Cks4ty4dWTu0LS09ib	-	66.132.159.25	4406	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795066833.937642	protocol	SSL	Ce3xl43ycJGXKPcYL1	-	66.228.62.150	48454	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795066938.511097	packet	GTPV1	CcfOiV1EsPgom5UM2k	-	109.105.210.67	60192	203.161.44.208	2123	udp	GTPv1 bad Version	-
+1795066964.505605	packet	GTPV1	CtpsKn3f9vgrbVhkSf	-	109.105.210.70	56930	203.161.44.208	2152	udp	GTPv1 bad Version	-
+1795068243.315392	protocol	SSL	CJpzYPWP7HSWygmLe	-	45.135.193.198	54082	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795072611.405731	protocol	SSL	CWTwrg1wlo4htpIvB5	-	47.251.185.192	50860	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795074060.912257	protocol	HTTP	C5yJG44RIzVx72Qkpi	-	103.179.240.180	45923	203.161.44.208	80	tcp	not a http request line	-
+1795074794.479529	protocol	SSL	C0IBjx2yAxnRKXDlpk	-	66.228.62.150	52434	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795077461.614046	protocol	SSL	CsItsZ9101iKZvVNi	-	199.165.159.137	49778	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795077631.524528	protocol	SSL	C6UWs71Pe4fHAMkIE2	-	45.79.151.165	13356	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795079492.616285	protocol	SSL	Cn2JUI3uUKfNvPss0b	-	89.248.172.11	32014	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795080876.682288	protocol	SSL	C8rkLR1DvSL0pq90q9	-	45.135.193.198	48558	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795080921.888541	protocol	SSL	CvzhNV3Gm0JnZS5RIh	-	45.135.193.198	54464	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795084094.964579	protocol	HTTP	CGsz1G20gMeiNBLrO6	-	59.103.104.114	54910	203.161.44.208	8080	tcp	not a http request line	-
+1795086382.706344	protocol	LDAP_UDP	CFV6811Oh0BrHhZNfd	-	147.203.255.20	44663	203.161.44.208	389	udp	&requires failed: ($$.tag.class == ASN1::ASN1Class::Universal && $$.tag.type_ == ASN1::ASN1Type::Sequence) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/ldap.spicy:306:33-306:130)	0\x84\x00\x00\x00-\x02\x01\x01c\x84\x00\x00\x00$\x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobject
+1795088034.748954	protocol	SSL	CN5Mr63Frln37IlJ3e	-	35.214.207.92	64456	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795091238.648181	protocol	SSL	Ckjac74IcwYLCxh7n3	-	18.218.118.203	51062	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795091304.599758	protocol	SSL	C3NGs33k9xxxCe4oda	-	18.218.118.203	54736	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795092708.661018	protocol	LDAP_UDP	C0109z26QhddsUFFi	-	192.53.123.226	38426	203.161.44.208	389	udp	&requires failed: ($$.tag.class == ASN1::ASN1Class::Universal && $$.tag.type_ == ASN1::ASN1Type::Sequence) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/ldap.spicy:306:33-306:130)	0\x84\x00\x00\x00-\x02\x01\x01c\x84\x00\x00\x00$\x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobject
+1795096210.979558	protocol	SSL	ClYZWi2MeO4ke5h2Pj	-	8.216.7.238	33030	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795100774.517680	packet	GTPV1	Ci8hj01qx7FW2evPcb	-	193.124.20.248	38513	203.161.44.208	2123	udp	GTPv1 bad Version	-
+1795102787.026686	protocol	SSL	CyP1ef4ihe1oAI0LQj	-	181.215.115.186	34850	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795104548.955157	protocol	SSL	CKQ7Kl1eEFYttElBS9	-	64.227.5.142	60070	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795106905.990835	protocol	SSL	CCUlbv27GIiV6zdGlj	-	66.132.186.173	10984	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795106923.146895	protocol	HTTP	CxJLlk1K1LrNV97ytf	-	66.132.186.173	14600	203.161.44.208	8080	tcp	not a http request line	-
+1795106952.102799	protocol	SSL	Cxf2f7rgNMaGsBaOc	-	66.132.186.173	49218	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795112270.236780	protocol	SSL	CfpzHf1FkcxXDecdS6	-	157.230.188.156	34068	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795112270.462848	protocol	SSL	COWL9878RJl3D4Cuk	-	157.230.188.156	34070	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795112270.764982	protocol	SSL	CvCWKM1OWjfOWz1Fk9	-	157.230.188.156	34072	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795112271.094434	protocol	SSL	C7ZIkAPpcM4LZ41Gb	-	159.223.110.154	14890	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795113005.296183	protocol	SSL	CY76SF1Et2qr20FKY3	-	45.135.193.198	46576	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795117295.185623	protocol	HTTP	CSsx2k39Lzzq94CBRd	-	175.107.215.139	11780	203.161.44.208	8080	tcp	not a http request line	-
+1795125790.912413	protocol	SSL	CbTKECH90N2rfC1u5	-	45.135.193.198	60046	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795129011.877289	protocol	SSL	CpiOrZ3fkrGjU59Nr3	-	66.249.74.167	62346	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795129012.222048	protocol	SSL	CSoEou19wh72u7kSWb	-	66.249.74.163	47109	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795129575.552143	protocol	SSL	CeWxC24qmRD5qVLQu3	-	18.218.118.203	36706	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795129842.099598	protocol	SSL	CZhMc94tJW0RcVtjdi	-	18.218.118.203	42826	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795130865.390855	protocol	SSL	CUvADK1TrM9Er7fbp3	-	216.180.246.59	52236	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795130873.435697	protocol	SSL	CkXfiH3lmCqy5ELa6k	-	152.32.172.191	52044	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795130873.936476	protocol	SSL	C1WzA8cmxGQxft06d	-	152.32.172.191	52176	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795132082.600832	packet	GTPV1	CrA9G736Gdtn18oEqj	-	185.242.226.166	60559	203.161.44.208	2123	udp	Binpac exception: binpac exception: out_of_bound: GTPv1_Header:teid: 8 > 1	-
+1795132447.727631	protocol	SSL	CKVIts3tnVePM65575	-	104.248.178.165	35426	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795132525.804733	protocol	SSL	CArUlE3zach6k1H2h1	-	185.242.226.108	45877	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795135288.040762	protocol	SSL	Cy6iaxinu1xvn3CLh	-	199.165.159.161	58822	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795137106.703054	protocol	SSL	C0uUo72JzS6WR6XEmj	-	184.105.139.69	15686	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795137910.118761	packet	TEREDO	CElesn4dxpC0v45BTi	-	89.21.67.178	33720	203.161.44.208	4500	udp	Teredo payload length	\x00\x00\x00\x00\x98\xa4\xf7zd\x94{\xbd\x00\x00\x00\x00\x00\x00\x00\x00\x01\x10\x02\x00\x00\x00\x00\x00\x00\x00\x01d\x00\x00\x01H\x00\x00\x00\x01
+1795142695.814380	protocol	SSL	C7e9pH0wdPgIfltkk	-	47.251.117.128	28166	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795142887.152975	protocol	SSL	CKZwuK2JekS0iiKG4e	-	66.132.172.219	9688	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795142901.172649	protocol	HTTP	CT96tE2Obv98Bvcdek	-	66.132.172.219	37996	203.161.44.208	80	tcp	not a http request line	-
+1795142916.664350	protocol	SSL	CCOqk04jMKKFI7pjFa	-	66.132.172.219	31620	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795143546.805388	protocol	SSL	C6lnxRFhIk2z2FsUh	-	164.52.24.185	44761	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795143557.834946	protocol	HTTP	CrcYBj3pfXgSZhU3C9	-	164.52.24.185	57847	203.161.44.208	80	tcp	not a http request line	-
+1795143563.938913	protocol	HTTP	Cd0vSd16ohu1A0O4K2	-	164.52.24.185	33913	203.161.44.208	80	tcp	not a http request line	-
+1795143570.155418	protocol	HTTP	C6gUPGsntHvV0uG9d	-	164.52.24.185	45589	203.161.44.208	80	tcp	not a http request line	-
+1795143576.730393	protocol	HTTP	C1VI1ggNA8Lb3bimb	-	164.52.24.185	50669	203.161.44.208	80	tcp	not a http request line	-
+1795144174.324839	protocol	HTTP	CjEEkx2xITnAoNGVWk	-	124.29.194.114	23164	203.161.44.208	80	tcp	not a http request line	-
+1795145282.957092	protocol	SSL	CQRlq62AJIRYZKVxFl	-	172.236.228.229	11768	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795145283.095126	protocol	SSL	CI1x4q26VCEDQhl1f3	-	172.236.228.229	11784	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795149313.227021	protocol	SSL	CTzeRE3vjNDmYFLxIi	-	18.218.118.203	42148	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795149385.443156	protocol	SSL	CNWpGq2xR9Mlj1TCQc	-	18.218.118.203	43280	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795151678.264583	protocol	SSL	CpgBTC2tNR4xvGzFi5	-	147.185.132.240	60674	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795151678.537563	protocol	SSL	CriTD61uWDA6Xpssvg	-	147.185.132.240	60686	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795152731.560301	protocol	LDAP_UDP	CX7K1I1kgKjb8iloXj	-	146.88.241.92	48194	203.161.44.208	389	udp	&requires failed: ($$.tag.class == ASN1::ASN1Class::Universal && $$.tag.type_ == ASN1::ASN1Type::Sequence) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/ldap.spicy:306:33-306:130)	0\x84\x00\x00\x00-\x02\x01\x01c\x84\x00\x00\x00$\x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobject
+1795153746.425462	protocol	SSL	ClIdhr3Hp4a7zb03sa	-	172.236.228.86	48028	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795153747.070654	protocol	SSL	CkqxjI22ii06GIzkbh	-	172.236.228.86	48034	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795153839.039908	protocol	SSL	CdEqwu4PJKA5rWJyvg	-	91.230.168.127	49007	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795154368.386824	protocol	SSL	CmMNovVOSDK7bX1Xl	-	66.132.195.55	27006	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795154390.155345	protocol	HTTP	C9d3S9nWyIuMzvn5c	-	66.132.195.55	24752	203.161.44.208	27017	tcp	not a http request line	-
+1795154420.234388	protocol	SSL	CVH05w3olEZ5ROe6Ne	-	66.132.195.55	30358	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795154645.366350	protocol	SSL	Cqitfw4gXjDF2ZJYzb	-	198.235.24.2	62114	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795154645.982163	protocol	SSL	CDJLkX3mx3rt78ryml	-	198.235.24.2	62126	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795155607.317685	protocol	HTTP	C1FLX24mixy2vMKwxf	-	185.213.154.223	53030	203.161.44.208	80	tcp	not a http request line	-
+1795155609.009740	protocol	HTTP	CkE8e5pDawPcEtDIi	-	185.213.154.223	53064	203.161.44.208	80	tcp	not a http request line	-
+1795155629.077013	protocol	HTTP	CTJF8p4sdMk2ZgX2cg	-	185.213.154.223	38884	203.161.44.208	8080	tcp	not a http request line	-
+1795155630.879691	protocol	HTTP	CirXMF1U0xWqTS18o	-	185.213.154.223	38900	203.161.44.208	8080	tcp	not a http request line	-
+1795155648.022260	protocol	HTTP	CfwPEr1LsHcAGvk193	-	185.213.154.223	52618	203.161.44.208	27017	tcp	not a http request line	-
+1795155651.153166	protocol	HTTP	C41AX6lH6YtQhVCT8	-	185.213.154.223	36008	203.161.44.208	27017	tcp	not a http request line	-
+1795157260.039866	protocol	SSL	CXdyLH1y3A89ymE389	-	45.148.10.5	11246	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795157260.430801	protocol	HTTP	CtexlI3wz00CPkJLt	-	45.148.10.5	11258	203.161.44.208	80	tcp	not a http request line	-
+1795157766.770954	protocol	SSL	CCderZ1OO1Q8cGTiRa	-	35.214.177.54	56494	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795158671.180270	packet	GTPV1	CNd3Nf23gBOrrdWYka	-	65.49.1.31	50487	203.161.44.208	2123	udp	GTPv1 bad Version	-
+1795161261.913982	protocol	SSL	Cx0g5695DLvmWigsb	-	62.210.142.64	39732	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795161374.962558	protocol	LDAP_UDP	CBINXANJSt9TDaPj4	-	185.94.111.1	46453	203.161.44.208	389	udp	expecting 1 bytes for unpacking value (0 bytes available) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/asn1.spicy:102:11-105:5)	0%\x02\x01\x01c \x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobjectclass0\x00\x00
+1795162309.239342	protocol	LDAP_UDP	Cr86dg3Wii8jwwgiKb	-	64.62.197.129	40766	203.161.44.208	389	udp	expecting 1 bytes for unpacking value (0 bytes available) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/asn1.spicy:102:11-105:5)	0\x84\x00\x00\x00-\x02\x01\x01c\x84\x00\x00\x00$\x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobject
+1795164491.863595	protocol	SSL	CPHluW396MMVlXECF3	-	38.54.16.231	55652	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795167854.032413	packet	GTPV1	CrwKo81aTvRF5zywn6	-	162.216.150.125	57216	203.161.44.208	2123	udp	GTPv1 bad Version	-
+1795168003.723362	protocol	SSL	CZW9xd2j7Oy1knjAth	-	172.105.128.13	50128	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795168004.617773	protocol	SSL	CY46us4BEMZ9cH0Rzd	-	172.105.128.13	50130	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795171436.337910	protocol	HTTP	Cp7MHf1OykFmxhVYQc	-	199.165.159.217	60580	203.161.44.208	80	tcp	not a http request line	-
+1795173000.840103	protocol	SSL	C3dg6w3PngdKxx3Bha	-	167.94.146.58	7458	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795173006.830004	protocol	SSL	CWwdb12M5OGUesFPja	-	167.94.146.58	42184	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795173010.695216	protocol	HTTP	CGPUux3j3p5Hxs7Kp8	-	167.94.146.58	42236	203.161.44.208	8080	tcp	not a http request line	-
+1795173023.947867	protocol	SSL	C34OLd2jRCFdEjArvc	-	167.94.146.58	16272	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795175196.584944	protocol	SSL	CCye382IP9LKlPV0j9	-	45.79.128.205	6800	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795175197.863927	protocol	SSL	C7IK5i2SlmyGPyy8Da	-	45.79.128.205	6806	203.161.44.208	80	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795177158.942852	protocol	SSL	CisbA24ciuovSoEqs5	-	151.243.11.140	40985	203.161.44.208	27017	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+1795177738.197126	protocol	LDAP_UDP	COzoJs2r4IkrG9yaii	-	217.60.242.22	46234	203.161.44.208	389	udp	&requires failed: ($$.tag.class == ASN1::ASN1Class::Universal && $$.tag.type_ == ASN1::ASN1Type::Sequence) (/usr/src/packages/BUILD/src/analyzer/protocol/ldap/ldap.spicy:306:33-306:130)	0\x84\x00\x00\x00-\x02\x01\x01c\x84\x00\x00\x00$\x04\x00\x0a\x01\x00\x0a\x01\x00\x02\x01\x00\x02\x01\x00\x01\x01\x00\x87\x0bobject
+1795179430.202384	protocol	SSL	C2tsDh2DYsoQ7BDs99	-	45.135.193.198	54366	203.161.44.208	8080	tcp	Invalid version late in TLS connection. Packet reported version: 21588	-
+#close	2026-11-27-01-44-35

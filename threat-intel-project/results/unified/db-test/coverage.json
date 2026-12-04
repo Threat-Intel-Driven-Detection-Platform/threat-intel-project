@@ -1,0 +1,89 @@
+{
+  "dataset": "REAL_PCAP_2026_11_25",
+  "original_ioc_records": 119989,
+  "log_records": {
+    "conn": 284658,
+    "dns": 409,
+    "http": 12021,
+    "files": 11933
+  },
+  "detection_events": 1,
+  "unique_matched_iocs": 1,
+  "context_associations": 124,
+  "unique_context_observables": 5,
+  "matches_by_type": {
+    "EXACT_IP": 1
+  },
+  "coverage": {
+    "total": 119989,
+    "checked": 81880,
+    "unmatched": 81879,
+    "no_telemetry": 36334,
+    "invalid": 6,
+    "matched": 1,
+    "unsupported": 1769
+  },
+  "coverage_by_type": {
+    "ip:port": {
+      "total": 5138,
+      "checked": 5138,
+      "unmatched": 5138
+    },
+    "sha256": {
+      "total": 18023,
+      "no_telemetry": 18023
+    },
+    "domain": {
+      "total": 29715,
+      "checked": 29715,
+      "unmatched": 29715
+    },
+    "url": {
+      "total": 38479,
+      "checked": 38473,
+      "unmatched": 38473,
+      "invalid": 6
+    },
+    "md5": {
+      "total": 9428,
+      "no_telemetry": 9428
+    },
+    "sha1": {
+      "total": 8883,
+      "no_telemetry": 8883
+    },
+    "ip": {
+      "total": 378,
+      "checked": 378,
+      "unmatched": 377,
+      "matched": 1
+    },
+    "cve": {
+      "total": 1627,
+      "unsupported": 1627
+    },
+    "hostname": {
+      "total": 8176,
+      "checked": 8176,
+      "unmatched": 8176
+    },
+    "yara": {
+      "total": 88,
+      "unsupported": 88
+    },
+    "email": {
+      "total": 49,
+      "unsupported": 49
+    },
+    "bitcoin_address": {
+      "total": 1,
+      "unsupported": 1
+    },
+    "ssl_cert_fingerprint": {
+      "total": 4,
+      "unsupported": 4
+    }
+  },
+  "coverage_percent": 68.2396,
+  "match_rate_percent": 0.0012
+}

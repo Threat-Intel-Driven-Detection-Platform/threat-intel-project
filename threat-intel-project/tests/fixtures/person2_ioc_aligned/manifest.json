@@ -1,0 +1,74 @@
+{
+  "dataset_label": "SYNTHETIC_IOC_ALIGNED_VALIDATION",
+  "notice": "Zeek records were generated locally from selected IOC values. No packets were sent and this is not evidence of real activity.",
+  "selected_iocs": [
+    {
+      "ioc_type": "ip",
+      "source": "Blocklist.de",
+      "ioc": "51.89.129.221",
+      "original_ioc_ref": null
+    },
+    {
+      "ioc_type": "sha1_hash",
+      "source": "OTX",
+      "ioc": "c6a4cf04929aecc8b27b77f6e510b6f0633ca0bf",
+      "original_ioc_ref": null
+    },
+    {
+      "ioc_type": "sha256_hash",
+      "source": "OTX",
+      "ioc": "918e2a5a01fdb0ad462b0242e4f23d51111031052a1ebd6a32d22be9cbd8dfb8",
+      "original_ioc_ref": null
+    },
+    {
+      "ioc_type": "md5_hash",
+      "source": "OTX",
+      "ioc": "129462164a7d52e9ea8560b60f0412c5",
+      "original_ioc_ref": null
+    },
+    {
+      "ioc_type": "domain",
+      "source": "OTX",
+      "ioc": "windefens.com",
+      "original_ioc_ref": null
+    },
+    {
+      "ioc_type": "hostname",
+      "source": "OTX",
+      "ioc": "m.studiotikva.com",
+      "original_ioc_ref": null
+    },
+    {
+      "ioc_type": "url",
+      "source": "OTX",
+      "ioc": "https://abc.fetish-friends.com/uploads/appclient.zip",
+      "original_ioc_ref": "ee928ad6d6d4c213"
+    },
+    {
+      "ioc_type": "ip:port",
+      "source": "ThreatFox",
+      "ioc": "103.141.225.232:8000",
+      "original_ioc_ref": null
+    }
+  ],
+  "log_records": {
+    "conn.log": 3,
+    "dns.log": 3,
+    "http.log": 2,
+    "files.log": 4
+  },
+  "malformed_lines": {
+    "conn.log": 0,
+    "dns.log": 0,
+    "http.log": 0,
+    "files.log": 0
+  },
+  "positive_matches": 8,
+  "contextual_matches": 0,
+  "negative_event_uids": [
+    "SYN-DNS-NEG",
+    "SYN-CONN-NEG",
+    "SYN-HTTP-NEG",
+    "SYN-FILE-NEG"
+  ]
+}

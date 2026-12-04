@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "denominator": "unique original IOC records; derived observables are excluded",
+  "log_availability": {
+    "conn.log": true,
+    "dns.log": true,
+    "http.log": true,
+    "files.log": true
+  },
+  "by_original_ioc_type": {
+    "bitcoin_address": {
+      "total": 1,
+      "eligible": 0,
+      "checked": 0,
+      "matched": 0,
+      "unmatched": 0,
+      "unsupported": 1
+    },
+    "cve": {
+      "total": 1627,
+      "eligible": 0,
+      "checked": 0,
+      "matched": 0,
+      "unmatched": 0,
+      "unsupported": 1627
+    },
+    "domain": {
+      "total": 29715,
+      "eligible": 29715,
+      "checked": 29715,
+      "matched": 0,
+      "unmatched": 29715,
+      "unsupported": 0
+    },
+    "email": {
+      "total": 49,
+      "eligible": 0,
+      "checked": 0,
+      "matched": 0,
+      "unmatched": 0,
+      "unsupported": 49
+    },
+    "hostname": {
+      "total": 8176,
+      "eligible": 8176,
+      "checked": 8176,
+      "matched": 0,
+      "unmatched": 8176,
+      "unsupported": 0
+    },
+    "ip": {
+      "total": 378,
+      "eligible": 378,
+      "checked": 378,
+      "matched": 0,
+      "unmatched": 378,
+      "unsupported": 0
+    },
+    "ip_port": {
+      "total": 5138,
+      "eligible": 5138,
+      "checked": 5138,
+      "matched": 0,
+      "unmatched": 5138,
+      "unsupported": 0
+    },
+    "md5": {
+      "total": 9428,
+      "eligible": 9428,
+      "checked": 9428,
+      "matched": 0,
+      "unmatched": 9428,
+      "unsupported": 0
+    },
+    "sha1": {
+      "total": 8883,
+      "eligible": 8883,
+      "checked": 8883,
+      "matched": 0,
+      "unmatched": 8883,
+      "unsupported": 0
+    },
+    "sha256": {
+      "total": 18023,
+      "eligible": 18023,
+      "checked": 18023,
+      "matched": 0,
+      "unmatched": 18023,
+      "unsupported": 0
+    },
+    "ssl_cert_fingerprint": {
+      "total": 4,
+      "eligible": 0,
+      "checked": 0,
+      "matched": 0,
+      "unmatched": 0,
+      "unsupported": 4
+    },
+    "url": {
+      "total": 38479,
+      "eligible": 38479,
+      "checked": 38479,
+      "matched": 0,
+      "unmatched": 38479,
+      "unsupported": 0
+    },
+    "yara": {
+      "total": 88,
+      "eligible": 0,
+      "checked": 0,
+      "matched": 0,
+      "unmatched": 0,
+      "unsupported": 88
+    }
+  },
+  "totals": {
+    "total": 119989,
+    "eligible": 118220,
+    "checked": 118220,
+    "matched": 0,
+    "unmatched": 118220,
+    "unsupported": 1769
+  },
+  "unique_detection_events": 0,
+  "limitations": [
+    "A match is an observed indicator in the specified Zeek field, not proof of compromise.",
+    "URL host matches are host-level evidence; only EXACT_FULL_URL matched both HTTP host and URI.",
+    "Hash IOC coverage is eligible only when files.log is supplied; absent hash evidence is unsupported, not unmatched.",
+    "When an IOC type lacks its required Zeek log, those records are unsupported and excluded from the checked denominator.",
+    "Derived observables retain their original IOC reference and are not counted as additional original IOCs."
+  ],
+  "derived_observable_context_groups": 2,
+  "derived_observable_context_associations": 4,
+  "derived_observable_context_by_log": {
+    "dns.log": 1,
+    "conn.log": 3
+  },
+  "input_records": {
+    "conn.log": 15075,
+    "dns.log": 100,
+    "http.log": 3275,
+    "files.log": 3284
+  },
+  "malformed_lines": {
+    "conn.log": 0,
+    "dns.log": 0,
+    "http.log": 0,
+    "files.log": 0
+  }
+}

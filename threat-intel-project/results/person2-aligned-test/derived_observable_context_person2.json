@@ -1,0 +1,51 @@
+[
+  {
+    "context_only": true,
+    "evidence_log": "http.log",
+    "matched_field": "host",
+    "matched_value": "abc.fetish-friends.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 5,
+    "related_url_ioc_refs_sample": [
+      "801ef30dd4d99537",
+      "8336acbe6f945d27",
+      "e56c35a31ce2fa1e",
+      "6d9902d4ea626520",
+      "ee928ad6d6d4c213"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2026-11-26T00:00:05+00:00",
+        "uid": "SYN-URL",
+        "src_ip": "192.0.2.10",
+        "dst_ip": "198.51.100.200"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 5
+  },
+  {
+    "context_only": true,
+    "evidence_log": "http.log",
+    "matched_field": "host",
+    "matched_value": "abc.fetish-friends.com",
+    "match_type": "URL_HOST_CONTEXT",
+    "association_count": 4,
+    "related_url_ioc_refs_sample": [
+      "801ef30dd4d99537",
+      "8336acbe6f945d27",
+      "e56c35a31ce2fa1e",
+      "6d9902d4ea626520"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2026-11-26T00:00:05+00:00",
+        "uid": "SYN-URL",
+        "src_ip": "192.0.2.10",
+        "dst_ip": "198.51.100.200"
+      }
+    ],
+    "evidence_note": "The HTTP host matches the host of an original URL IOC, but the URI does not confirm the full URL. Context only.",
+    "related_url_ioc_count": 4
+  }
+]

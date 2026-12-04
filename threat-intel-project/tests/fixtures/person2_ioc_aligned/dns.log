@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-26-00-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	query	qtype_name	rcode_name	answers
+#types	time	string	addr	port	addr	port	enum	string	string	string	vector[string]
+1795651201.0	SYN-DNS-1	192.0.2.10	53001	192.0.2.53	53	udp	windefens.com	A	NOERROR	198.51.100.200
+1795651202.0	SYN-DNS-2	192.0.2.10	53002	192.0.2.53	53	udp	m.studiotikva.com	A	NOERROR	198.51.100.200
+1795651220.0	SYN-DNS-NEG	192.0.2.10	53100	192.0.2.53	53	udp	unrelated.invalid	A	NXDOMAIN	-
+#close	2026-11-26-00-00-30

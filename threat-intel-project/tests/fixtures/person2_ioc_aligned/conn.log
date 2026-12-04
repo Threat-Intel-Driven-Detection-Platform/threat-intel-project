@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-11-26-00-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	conn_state
+#types	time	string	addr	port	addr	port	enum	string	string
+1795651203.0	SYN-IP	192.0.2.10	50000	51.89.129.221	443	tcp	ssl	SF
+1795651204.0	SYN-IPPORT	192.0.2.10	50001	103.141.225.232	8000	tcp	unknown	SF
+1795651221.0	SYN-CONN-NEG	192.0.2.10	55000	203.0.113.250	65000	tcp	unknown	SF
+#close	2026-11-26-00-00-30

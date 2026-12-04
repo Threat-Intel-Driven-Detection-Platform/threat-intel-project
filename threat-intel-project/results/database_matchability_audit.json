@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "audit_mode": "read_only",
+  "database": "C:\\Users\\NEXT STORE\\Documents\\Codex\\2026-11-23\\new-chat\\threat-intel-project\\data\\threat_intel.db",
+  "database_quality": {
+    "integrity_check": "ok",
+    "foreign_key_error_count": 0,
+    "original_ioc_records": 119989,
+    "derived_observable_records": 51192,
+    "source_counts": {
+      "OTX": 80621,
+      "ThreatFox": 6159,
+      "URLhaus": 33209
+    },
+    "types": {
+      "bitcoin_address": {
+        "records": 1,
+        "distinct_values": 1
+      },
+      "cve": {
+        "records": 1627,
+        "distinct_values": 780
+      },
+      "domain": {
+        "records": 29715,
+        "distinct_values": 28742
+      },
+      "email": {
+        "records": 49,
+        "distinct_values": 49
+      },
+      "hostname": {
+        "records": 8176,
+        "distinct_values": 7695
+      },
+      "ip": {
+        "records": 378,
+        "distinct_values": 337
+      },
+      "ip:port": {
+        "records": 5138,
+        "distinct_values": 5137
+      },
+      "md5_hash": {
+        "records": 9428,
+        "distinct_values": 8515
+      },
+      "sha1_hash": {
+        "records": 8883,
+        "distinct_values": 8036
+      },
+      "sha256_hash": {
+        "records": 18023,
+        "distinct_values": 16485
+      },
+      "ssl_cert_fingerprint": {
+        "records": 4,
+        "distinct_values": 4
+      },
+      "url": {
+        "records": 38479,
+        "distinct_values": 38217
+      },
+      "yara": {
+        "records": 88,
+        "distinct_values": 88
+      }
+    },
+    "duplicate_value_groups_across_sources": {
+      "sha256_hash": {
+        "groups": 1195,
+        "extra_records": 1538
+      },
+      "domain": {
+        "groups": 854,
+        "extra_records": 973
+      },
+      "md5_hash": {
+        "groups": 711,
+        "extra_records": 913
+      },
+      "sha1_hash": {
+        "groups": 646,
+        "extra_records": 847
+      },
+      "cve": {
+        "groups": 307,
+        "extra_records": 847
+      },
+      "hostname": {
+        "groups": 450,
+        "extra_records": 481
+      },
+      "url": {
+        "groups": 251,
+        "extra_records": 262
+      },
+      "ip": {
+        "groups": 39,
+        "extra_records": 41
+      },
+      "ip:port": {
+        "groups": 1,
+        "extra_records": 1
+      }
+    },
+    "duplicate_value_groups_within_source": {
+      "groups": 4449,
+      "extra_records": 5898
+    },
+    "duplicate_source_id_groups": 0
+  },
+  "zeek_matchability": {
+    "zeek_log_directory": "C:\\Users\\NEXT STORE\\Documents\\Codex\\2026-11-23\\new-chat\\threat-intel-project\\zeek\\logs",
+    "available_logs": {
+      "conn.log": true,
+      "dns.log": true,
+      "http.log": false,
+      "files.log": false
+    },
+    "record_counts": {
+      "conn.log": 182383,
+      "dns.log": 168848
+    },
+    "malformed_rows": {
+      "conn.log": 0,
+      "dns.log": 0
+    },
+    "matchability_by_ioc_type": {
+      "bitcoin_address": {
+        "records": 1,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "cve": {
+        "records": 1627,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "domain": {
+        "records": 29715,
+        "supported_by_available_logs": true,
+        "eligible_records": 29715,
+        "matched_original_records": 0
+      },
+      "email": {
+        "records": 49,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "hostname": {
+        "records": 8176,
+        "supported_by_available_logs": true,
+        "eligible_records": 8176,
+        "matched_original_records": 0
+      },
+      "ip": {
+        "records": 378,
+        "supported_by_available_logs": true,
+        "eligible_records": 378,
+        "matched_original_records": 0
+      },
+      "ip_port": {
+        "records": 5138,
+        "supported_by_available_logs": true,
+        "eligible_records": 5138,
+        "matched_original_records": 0
+      },
+      "md5": {
+        "records": 9428,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "sha1": {
+        "records": 8883,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "sha256": {
+        "records": 18023,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "ssl_cert_fingerprint": {
+        "records": 4,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "url": {
+        "records": 38479,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      },
+      "yara": {
+        "records": 88,
+        "supported_by_available_logs": false,
+        "eligible_records": 0,
+        "matched_original_records": 0
+      }
+    },
+    "coverage_totals": {
+      "total": 119989,
+      "eligible": 43407,
+      "checked": 43407,
+      "matched": 0,
+      "unmatched": 43407,
+      "unsupported": 76582
+    },
+    "detection_ioc_attributions": 0,
+    "unique_original_ioc_records_with_detection": 0,
+    "unique_evidence_observations": 0,
+    "derived_url_context_associations_not_detections": 167563
+  },
+  "interpretation": [
+    "Repeated IOC values are not automatically bad records; source-specific observations are preserved.",
+    "A repeated (source, id) identity is a data integrity issue.",
+    "Zero detections means no supported IOC matched the observed Zeek evidence; it does not prove the database is empty or the engine is broken.",
+    "Derived URL host/IP associations are context only and are not detections.",
+    "CVE, YARA, email, certificate fingerprint, and cryptocurrency indicators require other evidence types and are not network matches in this engine."
+  ]
+}

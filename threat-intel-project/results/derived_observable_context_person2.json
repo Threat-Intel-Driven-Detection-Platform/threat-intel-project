@@ -1,0 +1,696 @@
+[
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "answers",
+    "matched_value": "149.154.167.99",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 11,
+    "related_url_ioc_refs_sample": [
+      "10e8c6816f7b65b8"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:59:01.120139+00:00",
+        "uid": "CgwkYd35RyRYR5dqo4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:14:43.163684+00:00",
+        "uid": "CU1Bow1KaHHPhOhXw4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:14:47.510838+00:00",
+        "uid": "CTDyDPwBkSsAyg0Kf",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "about.gitlab.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 1354,
+    "related_url_ioc_refs_sample": [
+      "27431d163aac3431",
+      "022d47d2ee8b47ca",
+      "e19a7603a36a62af",
+      "926d269a04c3ea1a",
+      "2dc621e82c24a36b"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T12:01:56.973794+00:00",
+        "uid": "C2ORu61vnVwqNAfAJ4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T12:01:57.004659+00:00",
+        "uid": "CL2BPe4rOWB739E66i",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 677
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "api.github.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 27712,
+    "related_url_ioc_refs_sample": [
+      "a6bcc8c4cc894bd8",
+      "f6beecf06b181981",
+      "3e6143588a33ad4b",
+      "9028048ab1640158",
+      "7111cae1e459a58a"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:01:04.449924+00:00",
+        "uid": "CcGvwu4jNXqpSjLfEa",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:01:07.905234+00:00",
+        "uid": "CUCYcl1Ma7kpHhNvc2",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "192.35.51.30"
+      },
+      {
+        "timestamp": "2023-02-20T10:01:07.905169+00:00",
+        "uid": "CiXFVy4Ur2hvJfwrjl",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "192.26.92.30"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1732
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "bitbucket.org",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 1,
+    "related_url_ioc_refs_sample": [
+      "1db6cdfebc1b6a9f"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-22T15:15:51.264548+00:00",
+        "uid": "CtiAzYgietArYNMGf",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "cdn.discordapp.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 10368,
+    "related_url_ioc_refs_sample": [
+      "10829dba49955c2a",
+      "8b341eeb107b91fb",
+      "12fe1bbff439eb43",
+      "e17b108e1ebe1a34",
+      "3ee76128010e9c62"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T09:49:21.288765+00:00",
+        "uid": "CqGRWc2cQSngLBhdQ3",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T09:49:21.289010+00:00",
+        "uid": "Cs1dIi2W7iA5TS49F8",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T09:54:53.676805+00:00",
+        "uid": "Cr9akF3Xg3pQaDeUq5",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 144
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "cdn.jsdelivr.net",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 72,
+    "related_url_ioc_refs_sample": [
+      "57225218e304bc5f",
+      "351844a23f7b197d"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T11:25:09.807988+00:00",
+        "uid": "CqBerE2WJNS54LiPFb",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T15:49:45.104475+00:00",
+        "uid": "CZ3GIO3jZjK7wQg3U8",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T15:59:15.007130+00:00",
+        "uid": "CHIb3j44FLk1jrfHn8",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 2
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "collector.github.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 8660,
+    "related_url_ioc_refs_sample": [
+      "a6bcc8c4cc894bd8",
+      "f6beecf06b181981",
+      "3e6143588a33ad4b",
+      "9028048ab1640158",
+      "7111cae1e459a58a"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:01:00.203816+00:00",
+        "uid": "Cd0Qlq2mqSs38OMiSd",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:01:00.203572+00:00",
+        "uid": "C3tR442pDaQhvY4ktf",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:20:07.387854+00:00",
+        "uid": "C7lzmU138TUNGhzY9l",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1732
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "docs.google.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 98,
+    "related_url_ioc_refs_sample": [
+      "6b85035a547af962",
+      "e2aabeae424db5e7"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-25T12:58:33.498222+00:00",
+        "uid": "CyBywu8qhJpQG1Bf",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-25T12:58:33.514730+00:00",
+        "uid": "CEGXWC4cUC2rv11KZj",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-25T13:04:27.322747+00:00",
+        "uid": "CC9r7O280CGbbnfdgj",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 2
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "drive.google.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 234,
+    "related_url_ioc_refs_sample": [
+      "4f5253a585fda9da",
+      "9588aa656b1dbf69",
+      "eaa8a5e7b0757fd4",
+      "19fe547ad0151e6a",
+      "1048dce30139544f"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-22T15:11:08.895354+00:00",
+        "uid": "CyuqbJ2eDk8YQ9lYWi",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-22T15:15:58.789570+00:00",
+        "uid": "CcugZe1jg3UYkArWJ8",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-22T15:22:03.012965+00:00",
+        "uid": "CZzZPQ24rI2N6FR9ml",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 78
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "firebasestorage.googleapis.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 10,
+    "related_url_ioc_refs_sample": [
+      "a4490ee3d1f8367c",
+      "2ea8c2048264f9cd",
+      "6cd2c45ab441802e",
+      "fef8be58da946485",
+      "eddfd7b88e9c9f32"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:06:46.136876+00:00",
+        "uid": "CATGnd7HkXc4YqdRh",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:06:46.136876+00:00",
+        "uid": "CRyGaU22QF6xOP22k5",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 5
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "github.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 65816,
+    "related_url_ioc_refs_sample": [
+      "a6bcc8c4cc894bd8",
+      "f6beecf06b181981",
+      "3e6143588a33ad4b",
+      "9028048ab1640158",
+      "7111cae1e459a58a"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:00:52.180428+00:00",
+        "uid": "CG1DWo2PKaem5pYFBc",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:00:52.214117+00:00",
+        "uid": "CiGS31SiLPsh2t6Ni",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:19:59.019278+00:00",
+        "uid": "CJUF3b4rspS6mjKJS6",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1732
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "glb-db52c2cf8be544.github.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 6928,
+    "related_url_ioc_refs_sample": [
+      "a6bcc8c4cc894bd8",
+      "f6beecf06b181981",
+      "3e6143588a33ad4b",
+      "9028048ab1640158",
+      "7111cae1e459a58a"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:01:00.204574+00:00",
+        "uid": "C2iA823Hpibba55km6",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:20:07.390995+00:00",
+        "uid": "CgWzBd1QxqrKCXhLc4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T12:01:41.610097+00:00",
+        "uid": "CtsIU6dK16KkHvyNd",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1732
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "iplis.ru",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 5,
+    "related_url_ioc_refs_sample": [
+      "ecc6b7c5466b9743",
+      "a19fc67d27a83621",
+      "597363551c7e089b",
+      "e3a38588601b6452",
+      "eb1ee8de607d1155"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-22T15:16:24.975759+00:00",
+        "uid": "CHeHP71CQsy3zniYE3",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 5
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "media.discordapp.net",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 38,
+    "related_url_ioc_refs_sample": [
+      "46cc3e3a9232a4db"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T09:54:54.110671+00:00",
+        "uid": "CFQQLbe6LEHesdYf9",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T09:54:54.110670+00:00",
+        "uid": "CD6CLZ11CuX41GacU4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T09:57:42.610376+00:00",
+        "uid": "CI2zrL1rBeA1z9QJu6",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "raw.githubusercontent.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 13575,
+    "related_url_ioc_refs_sample": [
+      "66bd885466d54806",
+      "0943a27419b865a4",
+      "4ea18ae88cfee0f2",
+      "b5f97813d3bdd369",
+      "567ef527295c40a1"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-22T15:15:51.264791+00:00",
+        "uid": "CvxnJF3Y0AtETIlLVd",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 13575
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "steamcommunity.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 87,
+    "related_url_ioc_refs_sample": [
+      "9885f70d5f20b17d",
+      "ab9856ac1deaeaeb",
+      "3b0c6fa94326e6e0"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:44:45.987485+00:00",
+        "uid": "CCfJRQ2sNIIPR2Jge4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:44:45.987485+00:00",
+        "uid": "CNgm902MhVaGGJPvjd",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:46:22.573346+00:00",
+        "uid": "C5NfFd28meSb7HjgC4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 3
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "t.me",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 16,
+    "related_url_ioc_refs_sample": [
+      "15bb92352565804d",
+      "ed6033cd01e38caf"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T10:59:01.120139+00:00",
+        "uid": "CgwkYd35RyRYR5dqo4",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T10:59:01.120924+00:00",
+        "uid": "C5Kk0U34Pq0ofqCTm8",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:14:54.936188+00:00",
+        "uid": "C4ACi31LLHr5bP9Us7",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 2
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "telegram.me",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 6,
+    "related_url_ioc_refs_sample": [
+      "2568d0e304bbd295",
+      "0747af7acffb930c",
+      "747ddd4834d75f5a"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T11:14:54.974241+00:00",
+        "uid": "CyvBen4Fq2Yv3Mbe1a",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:14:54.987338+00:00",
+        "uid": "CymqtEwPh0AwPP8Vd",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 3
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "www.dropbox.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 1392,
+    "related_url_ioc_refs_sample": [
+      "2578cda741623561",
+      "e894f65af7a92d32",
+      "2c5f8f9443794c8f",
+      "34b763b64f4de787",
+      "c2618a3f33358c91"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T11:08:59.775012+00:00",
+        "uid": "CUzpHs4YpCXFikhpQk",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T11:08:59.779955+00:00",
+        "uid": "CIT3JzE7bFFO1aGd",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T12:18:44.318068+00:00",
+        "uid": "CHQ0uo38EcJJm7oyhc",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 87
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "www.github.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 31176,
+    "related_url_ioc_refs_sample": [
+      "a6bcc8c4cc894bd8",
+      "f6beecf06b181981",
+      "3e6143588a33ad4b",
+      "9028048ab1640158",
+      "7111cae1e459a58a"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T16:17:04.036440+00:00",
+        "uid": "C8ayay1VXaeD9V9Mkl",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-20T16:17:04.036656+00:00",
+        "uid": "C0wRtR3L264Ut1t2z8",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-21T09:39:14.288104+00:00",
+        "uid": "CHp8dc1y4XlFMGeXmi",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1732
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "www.linkedin.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 4,
+    "related_url_ioc_refs_sample": [
+      "8b689900fd104273"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2023-02-20T15:47:03.935014+00:00",
+        "uid": "CwEsJd2VRgfKdwdf4h",
+        "src_ip": "192.168.1.108",
+        "dst_ip": "1.1.1.1"
+      },
+      {
+        "timestamp": "2023-02-21T07:53:43.848577+00:00",
+        "uid": "CoUqMn4w4n2EQlTbbb",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "192.168.1.108"
+      },
+      {
+        "timestamp": "2023-02-21T07:53:43.848974+00:00",
+        "uid": "CrSPlK23fDdD21s8La",
+        "src_ip": "192.168.1.105",
+        "dst_ip": "192.168.1.108"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1
+  }
+]

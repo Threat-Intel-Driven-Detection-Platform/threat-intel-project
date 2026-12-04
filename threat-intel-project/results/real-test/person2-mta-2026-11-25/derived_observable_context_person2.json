@@ -1,0 +1,56 @@
+[
+  {
+    "context_only": true,
+    "evidence_log": "conn.log",
+    "matched_field": "id.orig_h",
+    "matched_value": "160.119.66.206",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 3,
+    "related_url_ioc_refs_sample": [
+      "2c29f6645e517bf1"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2026-11-19T01:03:24.597625+00:00",
+        "uid": "CwZNsV2tyctWZzt3Hk",
+        "src_ip": "160.119.66.206",
+        "dst_ip": "203.161.44.208"
+      },
+      {
+        "timestamp": "2026-11-19T03:24:34.177363+00:00",
+        "uid": "CRPBon4B0RpgU67Bn7",
+        "src_ip": "160.119.66.206",
+        "dst_ip": "203.161.44.208"
+      },
+      {
+        "timestamp": "2026-11-19T04:49:15.787296+00:00",
+        "uid": "CrQyNa4UJzWVvOcn2b",
+        "src_ip": "160.119.66.206",
+        "dst_ip": "203.161.44.208"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1
+  },
+  {
+    "context_only": true,
+    "evidence_log": "dns.log",
+    "matched_field": "query",
+    "matched_value": "example.com",
+    "match_type": "DERIVED_URL_OBSERVABLE_CONTEXT",
+    "association_count": 1,
+    "related_url_ioc_refs_sample": [
+      "61d3c8516f95f675"
+    ],
+    "evidence_samples": [
+      {
+        "timestamp": "2026-11-19T15:03:44.473608+00:00",
+        "uid": "CY9BNcAi7UDtv8NL1",
+        "src_ip": "193.163.125.82",
+        "dst_ip": "203.161.44.208"
+      }
+    ],
+    "evidence_note": "A URL-derived host/IP observable overlaps this network event. This is contextual evidence only, not a confirmed match to the full URL.",
+    "related_url_ioc_count": 1
+  }
+]

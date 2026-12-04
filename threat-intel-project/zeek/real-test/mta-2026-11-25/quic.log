@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	quic
+#open	2026-11-27-01-44-27
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	client_initial_dcid	client_scid	server_scid	server_name	client_protocol	history
+#types	time	string	addr	port	addr	port	string	string	string	string	string	string	string
+1795063598.523646	CD6cM51VZcrpic54of	89.37.172.142	19404	203.161.44.208	443	unknown-babababa	f857fa7486e7857a	1da64533a6ce1667	-	-	-	U
+1795174301.986811	Ckp8mD2N1JLOfel1T5	69.5.169.252	43694	203.161.44.208	443	unknown-babababa	fccafcbf06b71f04	c05821ca508b8adc	-	-	-	U
+#close	2026-11-27-01-44-35

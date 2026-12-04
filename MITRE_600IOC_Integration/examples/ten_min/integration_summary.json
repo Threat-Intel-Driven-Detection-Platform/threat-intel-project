@@ -1,0 +1,23 @@
+{
+  "dataset": "REAL_PCAP_2026_11_25_FINAL",
+  "detection_events": 15431,
+  "distinct_original_ioc_records_in_detections": 600,
+  "distinct_ioc_values_in_detections": 600,
+  "wazuh_alerts": 15426,
+  "alerts_matched_to_detection_ids": 15426,
+  "detections_without_wazuh_alert": 5,
+  "wazuh_alerts_without_detection": 0,
+  "distinct_candidate_technique_ids": 1,
+  "candidate_techniques": [
+    "T1595"
+  ],
+  "candidate_groups": 7,
+  "distinct_candidate_associated_alerts": 159,
+  "confirmed_techniques": 0,
+  "notes": [
+    "IOC records, IOC values, detections, alerts, and mapped events have different denominators.",
+    "Wazuh coverage is NOT complete if detections_without_wazuh_alert is positive.",
+    "Candidate technique mapping does not independently confirm malicious activity.",
+    "Scoring status is preserved but never converted to technique confirmation."
+  ]
+}

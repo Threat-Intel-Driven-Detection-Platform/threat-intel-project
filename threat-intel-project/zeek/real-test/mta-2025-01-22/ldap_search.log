@@ -1,0 +1,61 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap_search
+#open	2026-11-26-21-00-10
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	scope	deref_aliases	base_object	result_count	result	diagnostic_message	filter	attributes
+#types	time	string	addr	port	addr	port	int	string	string	string	count	string	string	string	vector[string]
+1737575096.546686	CvPO173gf1Sbtrmmna	10.1.17.215	50323	10.1.17.2	389	62	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575096.657384	CxTpTGqm3xrcNgMei	10.1.17.215	50327	10.1.17.2	389	63	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575099.690030	CuDFZH15mdMpfGuyQd	10.1.17.215	56455	10.1.17.2	389	64	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575099.690031	CuDFZH15mdMpfGuyQd	10.1.17.215	56455	10.1.17.2	389	65	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575110.911174	CxoM1m4ePlJxPYrVBk	10.1.17.215	52584	10.1.17.2	389	66	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575123.132728	C6J2XrWPKiUKRQxFg	10.1.17.215	50116	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575142.344956	CJ2MRH1kHrDLCXjcS2	10.1.17.215	50137	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575172.068385	CBMzyA3Bh4j7YNHADb	10.1.17.215	59817	10.1.17.2	389	67	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575172.213715	C6kNac2SYHlfqLMY96	10.1.17.215	50187	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575408.290221	C6G8QC2x2tZnLVGuJk	10.1.17.215	50200	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575412.943153	CDZVgI3aod0yA0mJb2	10.1.17.215	50204	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575528.964020	C7rkL54FwVbdtd8sn4	10.1.17.215	63209	10.1.17.2	389	68	base	never	-	1	success	-	(&(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainSid=S-1-5-21-408266568-3947399335-3725113099))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575529.143512	CaE3rIhm9ry7Hx8o3	10.1.17.215	50208	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575529.723223	CBKjkI1L6Q6IC2GU63	10.1.17.215	50213	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575615.460157	CCDw2D1mM24y3Jt0l7	10.1.17.215	50222	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575702.581419	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	1	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.581420	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	2	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.581422	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	7	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.581420	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	5	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.581422	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	4	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.581421	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	3	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.581421	CgShAj3ilx8CLPdx9h	10.1.17.215	57600	10.1.17.2	389	6	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575702.798863	CNoMEZPQV8xwokP1d	10.1.17.215	49677	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575707.569627	CEeFNH2spxdVi5d48e	10.1.17.215	58266	10.1.17.2	389	8	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575710.526370	CLsU2S1mAVihtsye	10.1.17.215	58267	10.1.17.2	389	9	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575729.594012	CYOwR84Cr6UnwWlzch	10.1.17.215	51349	10.1.17.2	389	10	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575729.703891	CwMUxaWs2oztTnGk6	10.1.17.215	49747	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575746.575301	CIVJr12MeyOVrsLSKc	10.1.17.215	51350	10.1.17.2	389	11	base	never	-	1	success	-	(&(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainSid=S-1-5-21-408266568-3947399335-3725113099))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575759.259510	CvUn582XGsxW5k4Yd5	10.1.17.215	51351	10.1.17.2	389	12	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737575759.397762	CV2cT92StD7dSRoPA6	10.1.17.215	49755	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575762.859847	Ckrhiq3VGpiIwN5UFk	10.1.17.215	49763	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575762.859846	Cfd5o44TiYV9V92G6g	10.1.17.215	49762	10.1.17.2	389	2	base	never	-	1	success	-	(objectclass=*)	-
+1737575780.413456	CuO6PM1HaJzHz4AVy	10.1.17.215	49772	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575781.138807	CzPSWt4SwEtS9cnZqc	10.1.17.215	49778	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737575997.915680	C5Sox14FhNKGYApWz4	10.1.17.215	49801	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737576000.202101	CJPYAG29gJybka8YTe	10.1.17.215	49819	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737576021.541931	C3wh6n3fMIU9PZSPid	10.1.17.215	49825	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737576421.238083	CNmCtG3cq2Wgw9LvPb	10.1.17.215	49847	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737576540.494838	CjGhwF1gtwfjRv3oIg	10.1.17.215	49850	10.1.17.2	389	13	base	never	-	1	success	-	(objectclass=*)	-
+1737576540.504655	CBwOrp3Ev7bb4mMm87	10.1.17.215	58018	10.1.17.2	389	18	base	never	-	1	success	-	(&(&(&(DnsDomain=ForestDnsZones.bluemoontuesday.com)(Host=DESKTOP-L8C5GSJ))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737576540.623891	CRhxVO3lHU8pRH61L1	10.1.17.215	58019	10.1.17.2	389	19	base	never	-	1	success	-	(&(&(&(DnsDomain=DomainDnsZones.bluemoontuesday.com)(Host=DESKTOP-L8C5GSJ))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737576599.971377	CqCJhM2VAOQNJbSDCh	10.1.17.215	49857	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577288.671259	CPUCOP3nquJ5P6voLa	10.1.17.215	49888	10.1.17.2	389	22	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x00000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737577288.806973	C31ZKj7OrQOAIQWai	10.1.17.215	49868	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577470.299112	CxuA621wBeHNscLVG3	10.1.17.215	49873	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577527.628726	CwJGGJ2WIzC0HReMf	10.1.17.215	49888	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577528.432648	CZEJ2s3MW0kvMIoGo1	10.1.17.215	49900	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577689.781207	C5q96B4EpkNREqDlpd	10.1.17.215	57439	10.1.17.2	389	23	base	never	-	1	success	-	(&(&(&(&(DnsDomain=BLUEMOONTUESDAY.COM)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737577691.721822	CiSLBEK2aOs2vzWyf	10.1.17.215	52149	10.1.17.2	389	24	base	never	-	1	success	-	(&(&(&(&(DnsDomain=bluemoontuesday.com.)(Host=DESKTOP-L8C5GSJ))(DomainGuid=a9f4bb2e-0298-4dd2-9a1d-30c12e3ee817))(NtVer=0x20000016))(DnsHostName=DESKTOP-L8C5GSJ.bluemoontuesday.com))	-
+1737577691.827620	CRAx9e2rDlDLxZIiGc	10.1.17.215	49930	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577692.536719	CVCzqTMfySuDAfoz1	10.1.17.215	49942	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+1737577959.015638	CzspJ28IM0COOs4U6	10.1.17.215	49963	10.1.17.2	389	1	base	never	-	1	success	-	(objectclass=*)	-
+#close	2026-11-26-21-00-12

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "note": "DNS/connection dataset provenance is not confirmed by this normalizer. Synthetic HTTP validation remains separate.",
+  "datasets": [
+    {
+      "dataset_label": "network_dataset_unverified",
+      "detection_events": 167563,
+      "unique_iocs_matched": 16319,
+      "match_types": {
+        "EXACT_DOMAIN": 91722,
+        "EXACT_IP": 11,
+        "SUBDOMAIN_OF_IOC_DOMAIN": 75830
+      },
+      "evidence_sources": {
+        "dns.log": 167563
+      }
+    },
+    {
+      "dataset_label": "synthetic_validation",
+      "detection_events": 6,
+      "unique_iocs_matched": 5,
+      "match_types": {
+        "EXACT_FULL_URL": 1,
+        "EXACT_URL_HOST": 5
+      },
+      "evidence_sources": {
+        "http.log": 6
+      }
+    }
+  ],
+  "original_files_modified": false
+}

@@ -1,0 +1,23 @@
+{
+  "name": "gak",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "python scripts/build_data.py",
+    "api": "python -m uvicorn backend_api.main:app --reload --host 127.0.0.1 --port 8000",
+    "dev:all": "concurrently -k \"npm:api\" \"npm:dev\""
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10",
+    "concurrently": "^9.1.0"
+  }
+}

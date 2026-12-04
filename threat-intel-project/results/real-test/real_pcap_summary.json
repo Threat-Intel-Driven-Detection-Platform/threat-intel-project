@@ -1,0 +1,15 @@
+{
+  "test_type": "real_pcap_validation",
+  "pcap_log_directory": "C:\\Users\\NEXT STORE\\threat-intel-project\\zeek\\real-test\\mta-2025-01-22",
+  "database_mode": "read_only",
+  "original_iocs_loaded": 171181,
+  "dns_records": 817,
+  "connection_records": 859,
+  "malformed_dns_lines": 0,
+  "malformed_connection_lines": 0,
+  "total_match_events": 0,
+  "unique_matched_iocs": 0,
+  "matches_by_type": {},
+  "http_matching": "Not included in this run; HTTP matcher is separate.",
+  "hash_matching": "Not included in this run."
+}

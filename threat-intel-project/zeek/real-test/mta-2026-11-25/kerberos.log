@@ -1,0 +1,15 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	kerberos
+#open	2026-11-27-01-44-27
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	request_type	client	service	success	error_msg	from	till	cipher	forwardable	renewable	client_cert_subject	client_cert_fuid	server_cert_subject	server_cert_fuid
+#types	time	string	addr	port	addr	port	string	string	string	bool	string	time	time	string	bool	bool	string	string	string	string
+1795066669.734589	Cd4zLahmKad8rlfIi	109.105.210.69	48707	203.161.44.208	88	AS	/NM	krbtgt/NM	-	-	-	0.000000	-	T	T	-	-	-	-
+1795070593.409902	C0mHlEeWr8sR5PXJ8	77.67.26.26	56790	203.161.44.208	88	AS	user-11fa8973/LOCAL	krbtgt/LOCAL	-	-	-	1795156723.000000	-	F	F	-	-	-	-
+1795097466.264904	CqaEEm4Dv3X0cUOfQ9	193.163.125.85	20129	203.161.44.208	88	AS	/NM	krbtgt/NM	-	-	-	1795097526.000000	-	T	F	-	-	-	-
+1795137046.263929	CLaIstRTAFemcn831	147.185.132.129	54398	203.161.44.208	88	AS	Xpanse/REALM.com	krbtgt/REALM.com	-	-	-	1700700175.000000	-	T	F	-	-	-	-
+1795137049.706664	Cd1qZp3LmXtHxDHiQ4	94.102.49.193	24067	203.161.44.208	88	AS	/NM	krbtgt/NM	-	-	-	0.000000	-	T	T	-	-	-	-
+1795156896.823858	CqVb9F1hvfXy1mNIB8	69.5.169.238	45975	203.161.44.208	88	AS	user-1ac67710/LOCAL	krbtgt/LOCAL	-	-	-	1795243294.000000	-	F	F	-	-	-	-
+#close	2026-11-27-01-44-35

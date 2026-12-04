@@ -1,0 +1,29 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ldap_search
+#open	2026-11-27-01-44-25
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	message_id	scope	deref_aliases	base_object	result_count	result	diagnostic_message	filter	attributes
+#types	time	string	addr	port	addr	port	int	string	string	string	count	string	string	string	vector[string]
+1795047874.816608	CX1hDn1qnsazVTXnz3	154.80.128.231	37202	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795053041.485966	C65cuGcr1MOaIzTb2	64.62.197.19	60853	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795061187.380039	CPrEc822biDFFKHnS8	141.98.11.129	42001	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795063746.464417	Cym8LG19yjdtaPBt5c	45.135.193.115	38280	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795066755.698737	CrAZbm46e1SdWelEJi	109.105.210.70	58761	203.161.44.208	389	1	base	never	-	0	-	-	(objectClass=*)	-
+1795075943.902812	Cbh0Va1rkuv58KCGL9	91.230.168.216	9828	203.161.44.208	389	7	base	never	-	0	-	-	(objectClass=*)	-
+1795076587.931183	C9RXRD3tNagPbZr4h	91.231.89.88	44857	203.161.44.208	389	7	base	never	-	0	-	-	(objectClass=*)	-
+1795086382.706344	CFV6811Oh0BrHhZNfd	147.203.255.20	44663	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795087765.476312	CSpmJ33tpXDXc9AKaa	151.243.11.230	44883	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795092708.661018	C0109z26QhddsUFFi	192.53.123.226	38426	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795100037.529380	CHNWwcXa8HUKe1J33	151.243.11.105	61077	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795108556.660789	CAeuubzhbLfXhx6dk	45.198.224.251	49217	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795111863.891425	CfGJCj3LPGgKGpEoG2	45.135.193.115	57655	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795149769.474049	CM7jj44qWjKeMehfIi	154.80.128.231	60062	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795152731.560301	CX7K1I1kgKjb8iloXj	146.88.241.92	48194	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795159395.431768	CTP5CN22Dbta1dfV1c	141.98.11.129	38365	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795161374.962558	CBINXANJSt9TDaPj4	185.94.111.1	46453	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795162309.239342	Cr86dg3Wii8jwwgiKb	64.62.197.129	40766	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795171809.189241	CEsb1W3L0A7IixoUT2	45.135.193.115	35305	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+1795177738.197126	COzoJs2r4IkrG9yaii	217.60.242.22	46234	203.161.44.208	389	1	base	never	-	0	-	-	(objectclass=*)	-
+#close	2026-11-27-01-44-35

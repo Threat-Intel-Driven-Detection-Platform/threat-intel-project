@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "denominator": "unique original IOC records; derived observables are excluded",
+  "log_availability": {
+    "conn.log": true,
+    "dns.log": true,
+    "http.log": true,
+    "files.log": true
+  },
+  "by_original_ioc_type": {
+    "domain": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "hostname": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "ip": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "ip_port": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "md5": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "sha1": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "sha256": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    },
+    "url": {
+      "total": 1,
+      "eligible": 1,
+      "checked": 1,
+      "matched": 1,
+      "unmatched": 0,
+      "unsupported": 0
+    }
+  },
+  "totals": {
+    "total": 8,
+    "eligible": 8,
+    "checked": 8,
+    "matched": 8,
+    "unmatched": 0,
+    "unsupported": 0
+  },
+  "unique_detection_events": 8,
+  "limitations": [
+    "A match is an observed indicator in the specified Zeek field, not proof of compromise.",
+    "URL host matches are host-level evidence; only EXACT_FULL_URL matched both HTTP host and URI.",
+    "Hash IOC coverage is eligible only when files.log is supplied; absent hash evidence is unsupported, not unmatched.",
+    "When an IOC type lacks its required Zeek log, those records are unsupported and excluded from the checked denominator.",
+    "Derived observables retain their original IOC reference and are not counted as additional original IOCs."
+  ],
+  "derived_observable_context_groups": 0,
+  "derived_observable_context_associations": 0,
+  "derived_observable_context_by_log": {},
+  "dataset_label": "SYNTHETIC_IOC_ALIGNED_VALIDATION",
+  "fixture_note": "Zeek records were generated locally from selected IOC values. No packets were sent and this is not evidence of real activity.",
+  "selected_ioc_types": [
+    "ip",
+    "sha1_hash",
+    "sha256_hash",
+    "md5_hash",
+    "domain",
+    "hostname",
+    "url",
+    "ip:port"
+  ],
+  "malformed_lines": {
+    "conn.log": 0,
+    "dns.log": 0,
+    "http.log": 0,
+    "files.log": 0
+  },
+  "expected_negative_events": [
+    "SYN-DNS-NEG",
+    "SYN-CONN-NEG",
+    "SYN-HTTP-NEG",
+    "SYN-FILE-NEG"
+  ]
+}

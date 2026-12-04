@@ -1,0 +1,13 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-11-26-00-00-00
+#fields	ts	fuid	source	mime_type	filename	seen_bytes	total_bytes	md5	sha1	sha256
+#types	time	string	string	string	string	count	count	string	string	string
+1795651206.0	SYN-FILE-1	HTTP	application/octet-stream	sample-1.bin	128	128	129462164a7d52e9ea8560b60f0412c5	-	-
+1795651207.0	SYN-FILE-2	HTTP	application/octet-stream	sample-2.bin	128	128	-	c6a4cf04929aecc8b27b77f6e510b6f0633ca0bf	-
+1795651208.0	SYN-FILE-3	HTTP	application/octet-stream	sample-3.bin	128	128	-	-	918e2a5a01fdb0ad462b0242e4f23d51111031052a1ebd6a32d22be9cbd8dfb8
+1795651223.0	SYN-FILE-NEG	HTTP	application/octet-stream	unrelated.bin	4	4	00000000000000000000000000000000	0000000000000000000000000000000000000000	0000000000000000000000000000000000000000000000000000000000000000
+#close	2026-11-26-00-00-30

@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-28-16-32-26
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool
+1795881928.056527	CNroM81nDmqhUFm6ri	10.10.10.50	50000	10.10.10.1	53	udp	0	-	1.tcp.us-cal-1.ngrok.io	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F
+1795881928.106527	CVPvZh4zqDczon4UXa	10.10.10.50	50001	10.10.10.1	53	udp	1	-	1.tcp.sa.ngrok.io	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F
+1795881928.156527	CSYatb2nWhT18cq9Ca	10.10.10.50	50002	10.10.10.1	53	udp	2	-	0.ygg.l1qu1d.net	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F
+#close	2026-11-28-16-32-26

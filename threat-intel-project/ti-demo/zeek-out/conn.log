@@ -1,0 +1,22 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-11-28-16-32-26
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents	ip_proto
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]	count
+1795881928.056527	CNroM81nDmqhUFm6ri	10.10.10.50	50000	10.10.10.1	53	udp	dns	-	-	-	S0	T	T	0	D	1	69	0	0	-	17
+1795881928.106527	CVPvZh4zqDczon4UXa	10.10.10.50	50001	10.10.10.1	53	udp	dns	-	-	-	S0	T	T	0	D	1	63	0	0	-	17
+1795881928.156527	CSYatb2nWhT18cq9Ca	10.10.10.50	50002	10.10.10.1	53	udp	dns	-	-	-	S0	T	T	0	D	1	62	0	0	-	17
+1795881927.906527	Cj1uXw22DNDx1yG0Kd	10.10.10.50	40009	1.61.216.113	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881927.456528	C9mo0g1AjGFVqJqUxj	10.10.10.50	40006	1.62.87.116	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881927.756527	CRVLn02q40fGIWzpFg	10.10.10.50	40008	103.27.80.145	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881927.306528	CncRFd4Ayh42xFsF9	10.10.10.50	40005	101.108.102.23	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881927.606528	CHRpOffsts0Y8TJzf	10.10.10.50	40007	1.61.219.148	443	tcp	-	0.099999	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881927.156528	CKqyHM1z6iSvHrH3Pf	10.10.10.50	40004	101.53.80.20	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881927.006528	CZ0Gmv2wgcXQOj3Xo9	10.10.10.50	40003	102.216.154.102	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881926.856528	C8a1mVXFHDBAbjFvb	10.10.10.50	40002	1.23.99.116	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881926.706528	CYR0mGs0TWvRRLZLd	10.10.10.50	40001	1.62.112.38	443	tcp	-	0.100000	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+1795881926.556529	CrTi871JHgYs9zJD0g	10.10.10.50	40000	103.9.77.116	443	tcp	-	0.099999	0	0	S1	T	F	0	ShA	2	80	1	40	-	6
+#close	2026-11-28-16-32-26

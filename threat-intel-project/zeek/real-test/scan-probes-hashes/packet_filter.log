@@ -1,0 +1,1 @@
+{"ts":1796062499.954458,"node":"zeek","filter":"ip or not ip","init":true,"success":true}
